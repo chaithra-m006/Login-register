@@ -68,24 +68,9 @@ function isActiveForm($formName, $activeForm) {
     </div>
 
 <script src = "script.js">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <script src = "script.js">
 
 </script>
 </body>
+
 </html>
